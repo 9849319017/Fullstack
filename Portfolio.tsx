@@ -3,7 +3,8 @@ import React from "react";
 const App: React.FC = () => {
   return (
     <div style={styles.container}>
-      <h1>John Doe</h1>
+      <h1>prabin basnet
+      </h1>
       <p>Frontend Web Developer</p>
 
       <h2>About Me</h2>
@@ -38,10 +39,10 @@ const App: React.FC = () => {
 
       <h2>Contact</h2>
       <p>
-        Email: <a href="mailto:johndoe@example.com">johndoe@example.com</a>
+        Email: <a href="mailto:prabin@example.com">prabin@example.com</a>
       </p>
       <p>
-        GitHub: <a href="#">github.com/johndoe</a>
+        GitHub: <a href="#">github.com/prabin</a>
       </p>
     </div>
   );
